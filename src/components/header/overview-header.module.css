@@ -1,0 +1,82 @@
+@font-face {
+  font-family: "Mitr";
+  src: url("/fonts/Mitr-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Michroma";
+  src: url("/fonts/Michroma-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Micro5";
+  src: url("/fonts/Micro5-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --text-color: #eee;
+  --magenta: rgba(157, 92, 146, 0.5);
+  ---dark-magenta: #5e1251;
+
+  --text-l-font: "Micro5", sans-serif;
+  --text-h-font: "Michroma", sans-serif;
+  --text-p-font: "Mitr", sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+  color: var(--text-color);
+  background-color: var(--magenta);
+  max-height: 70px;
+  overflow: hidden;
+}
+
+.header h1 {
+  font-family: var(--text-l-font);
+  font-size: 80px;
+}
+
+.header button {
+  font-family: var(--text-h-font);
+  padding: 0.5rem 1rem;
+  text-transform: uppercase;
+  border: transparent;
+  color: var(--text-color);
+  background: var(---dark-magenta);
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.1s ease-in,
+    box-shadow 0.1s ease-out;
+}
+
+.header button:hover {
+  border: 1px solid #eee;
+  box-shadow: 1px 3px 6px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 720px) {
+  .header {
+    height: 50px;
+  }
+
+  .header h1 {
+    font-size: 50px;
+  }
+
+  .header button {
+    padding: 0.3rem 0.6rem;
+    font-size: 11px;
+  }
+}
